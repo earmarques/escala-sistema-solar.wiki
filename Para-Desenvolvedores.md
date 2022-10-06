@@ -4,4 +4,27 @@ Este projeto foi apresentado ao Professor Dr. Lucimar Sasso como trabalho final 
 
 Ao invés de fazer um site com várias páginas de um consultório de dentista ou escritório de advocacia, resolvi criar uma única página, mas que fosse rica em JavaScipt na qual pudesse aplicar as tecnologias que vinha estudando. Sou professor de Física e estava na ocasião lecionando Astronomia para minhas turmas do 1°ano do Ensino Médio da escola José Felício Miziara de São José do Rio Preto/SP. A sequência didática que fiz junto aos alunos pode ser vista na seção Para Professores. Aqui trataremos da parte técnica do desenvolvimento. 
 
-![Imagem do Projeto](https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/projeto.png)
+## Apresentação
+
+Podemos identificar na figura abaixo quatro blocos de elementos principais.
+
+***OBS.:*** Aqui não será falado sobre a semântica ou da finalidade. Isso está na seção Para Professores. Aqui vamos falar só dos elementos html.
+
+
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/projeto.png width=60%>
+
+
+#### _Bloco 1_: Imagem do sistema solar
+O primeiro é estático e está na parte superior, onde temos o _album de família_ do sistema solar nas proporções relativas corretas. A imagem possui um mapeamento que escreve logo acima da imagem o nome do planeta em que o ponteiro do mouse estiver em cima. No caso da imagem, o mouse estava sobre o planeta Neturno.   
+
+Os demais blocos são os dinâmicos, pois têm muito JavaScript em seu comportamento. 
+
+#### _Bloco 2_: Tabela de dados
+
+Na tabela temos os dados dos planetas. 
+
+#### _Bloco 3_: Cálculo desejado  
+
+#### _Bloco 4_: Regra de 3
+
+
