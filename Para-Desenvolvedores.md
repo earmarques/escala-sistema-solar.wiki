@@ -8,7 +8,8 @@ Ao invés de fazer um site com várias páginas de um consultório de dentista o
 
 Podemos identificar na figura abaixo quatro blocos de elementos principais.
 
-***OBS.:*** Aqui não será falado sobre a semântica ou da finalidade. Isso está na seção Para Professores. Aqui vamos falar só dos elementos html.
+***OBS.:*** Aqui não será falado sobre a semântica ou da finalidade. Isso está na seção [Para Professores](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Professores#contexto).
+<br>Aqui vamos falar só de elemento html e de seu comportamento.
 
 
 <img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/projeto.png width=60%>
@@ -21,7 +22,10 @@ Os demais blocos são os dinâmicos, pois têm muito JavaScript em seu comportam
 
 #### _Bloco 2_: Tabela de dados
 
-Na tabela temos os dados dos planetas. 
+Na tabela temos os dados dos planetas. A medida que o mouse passa por cima da linha ela é destacada. Isso foi feito com Javascript puro, não foi usada nenhuma biblioteca. Lembrando que estavamos estudando, queríamos entender como o JS manipula os elementos html por debaixo do capô. 
+<br>Clicando na tabela, a a linha selecionada é destacada e o campo _Planeta Selecionado_ é atualizado.
+
+
 
 #### _Bloco 3_: Cálculo desejado  
 
