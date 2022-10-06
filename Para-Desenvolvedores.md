@@ -13,7 +13,7 @@ Podemos identificar na figura abaixo quatro blocos de elementos principais.
 ### _Bloco 1_: Imagem do sistema solar
 O primeiro é estático e está na parte superior, onde temos o _album de família_ do sistema solar nas proporções relativas corretas. A imagem possui um mapeamento que escreve logo acima da imagem o nome do planeta em que o ponteiro do mouse estiver em cima. No caso da imagem, o mouse estava sobre o planeta Neturno.   
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png><br>_Figura 1: Visão geral_
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/family-album.png width=80%><br>_Figura 2: Sol e planetas na escala real_
 
 
 Os demais blocos são os dinâmicos, pois têm muito JavaScript em seu comportamento. 
@@ -24,20 +24,20 @@ Na tabela temos os dados dos planetas. A medida que o mouse passa por cima da li
 
 Clicando na tabela, a a linha selecionada é destacada e dispara um evento em que o campo _Planeta Selecionado_ é atualizado e através do _design pattern Observer_ o bloco 3 da seleção do tipo de cálculo e toda a conta do bloco 4 da regra de 3 é atualizado. A modelagem com os padrões MVM e _Observer_ será explicado na seção Desenvolvimento.
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png width=60%><br>_Figura 2: Sincronismo entre tabela e elementos dos demais blocos_
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png width=60%><br>_Figura 3: Sincronismo entre tabela e elementos dos demais blocos_
 
 ### _Bloco 3_: Cálculo desejado  
 Este bloco e o seguinte estão inicialmente ocultados na página. Após a primeira seleção de uma linha da tabela o bloco de _Escolha o cálculo que deseja realizar_ é revelado. Num primeiro momento apenas duas abas são mostradas, aguardando que o usuário escolha qual cálculo deseja realizar. As abas estão sem destaque e com fundo preto indicando que nehuma aba ainda fora selecionada. 
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3a.png width=50%><br>_Figura 3: Abas de seleção da regra de 3_
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3a.png width=50%><br>_Figura 4: Abas de seleção da regra de 3_
 
 Se o usuário clicar na aba _Diâmetro do Planeta_ um pequeno painel mostrando conversão de unidades para notação científica é mostrado e com um pequeno atraso a regra de 3 é exibida. A fonte do texto muda para negrito e na cor branca, com o fundo em vinho na mesma cor do panel da notação científica e com borda dando a noção de continuidade e evidenciando qual aba foi selecionada.
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3b.png width=50%><br>_Figura 4: Aba diâmetro selecionada, painel de unidades regra de 3 exibida_
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3b.png width=50%><br>_Figura 5: Aba diâmetro selecionada, painel de unidades regra de 3 exibida_
 
 Se o usuário selecionar a aba _Distância do Planeta ao Sol_ o bloco da regra de 3 é ocultado e é oferecido ao usuário duas opções em _radio buttom_ para que possa escolher com qual base de referência deseja fazer a conta. Ao passar com o mouse em cima a opção é destacada. 
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3c.png width=50%><br>_Figura 5: Painel de seleção da distância orbital_
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3c.png width=50%><br>_Figura 6: Painel de seleção da distância orbital_
 
 Uma vez que o usuário tenha feito sua escolha o bloco de regra de 3 é exibido fazendo a conta com a escolha correspondente. 
 <br>A exibição e ocultação apresenta uma animação com a biblioteca JQuery, mas tudo o mais foi feito com JavaScript puro manipulando css do elementos html.
