@@ -35,8 +35,14 @@ Este bloco e o seguinte estão inicialmente ocultados na página. Após a primei
 
 Se o usuário clicar na aba _Diâmetro do Planeta_ um pequeno painel mostrando conversão de unidades para notação científica é mostrado e com um pequeno atraso a regra de 3 é exibida. A fonte do texto muda para negrito e na cor branca, com o fundo em vinho na mesma cor do panel da notação científica e com borda dando a noção de continuidade e evidenciando qual aba foi selecionada.
 
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3b.png width=40%><br>_Figura 4: Aba diâmetro selecionada, painel de unidades regra de 3 exibida_
 
+Se o usuário selecionar a aba _Distância do Planeta ao Sol_ o bloco da regra de 3 é ocultado e é oferecido ao usuário duas opções em _radio buttom_ para que possa escolher com qual base de referência deseja fazer a conta. Ao passar com o mouse em cima a opção é destacada. 
 
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/bloco3c.png width=40%><br>_Figura 5: Painel de seleção da distância orbital_
+
+Uma vez que o usuário tenha feito sua escolha o bloco de regra de 3 é exibido fazendo a conta com a escolha correspondente. 
+<br>A exibição e ocultação apresenta uma animação com a biblioteca JQuery, mas tudo o mais foi feito com JavaScript puro manipulando css do elementos html.
 
 ### _Bloco 4_: Regra de 3
 
