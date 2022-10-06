@@ -1,6 +1,4 @@
 
-<br>
-
 ## Apresentação
 
 Podemos identificar na figura abaixo quatro blocos de elementos principais.
