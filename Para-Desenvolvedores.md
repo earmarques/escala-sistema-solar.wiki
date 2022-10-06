@@ -26,7 +26,7 @@ Na tabela temos os dados dos planetas. A medida que o mouse passa por cima da li
 
 Clicando na tabela, a a linha selecionada é destacada e dispara um evento em que o campo _Planeta Selecionado_ é atualizado e através do _design pattern Observer_ o bloco 3 da seleção do tipo de cálculo e toda a conta do bloco 4 da regra de 3 é atualizado. A modelagem com os padrões MVM e _Observer_ será explicado na seção Desenvolvimento.
 
-<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png width=40%>
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png width=50%>
 
 #### _Bloco 3_: Cálculo desejado  
 
