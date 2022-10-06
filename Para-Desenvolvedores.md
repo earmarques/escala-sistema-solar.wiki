@@ -45,5 +45,15 @@ Uma vez que o usuário tenha feito sua escolha o bloco de regra de 3 é exibido 
 <br>A exibição e ocultação apresenta uma animação com a biblioteca JQuery, mas tudo o mais foi feito com JavaScript puro manipulando css do elementos html.
 
 ### _Bloco 4_: Regra de 3
+O único elemento ativo e que reflete alterações somente sobre o próprio bloco é a caixa de seleção que vai de 1 a 10. Ao selecionar um número todo o cálculo é atualizado.
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/regra3.png width=40%><br>_Figura 7: Cálculo de proporções_
+
+[:arrow_up: Ir ao topo]
 
 
+
+
+
+
+
+[:arrow_forward: Próximo]
