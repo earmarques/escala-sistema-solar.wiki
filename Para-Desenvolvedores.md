@@ -13,6 +13,9 @@ Podemos identificar na figura abaixo quatro blocos de elementos principais.
 ### _Bloco 1_: Imagem do sistema solar
 O primeiro é estático e está na parte superior, onde temos o _album de família_ do sistema solar nas proporções relativas corretas. A imagem possui um mapeamento que escreve logo acima da imagem o nome do planeta em que o ponteiro do mouse estiver em cima. No caso da imagem, o mouse estava sobre o planeta Neturno.   
 
+<img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/astro-selecionadoverde.png><br>_Figura 1: Visão geral_
+
+
 Os demais blocos são os dinâmicos, pois têm muito JavaScript em seu comportamento. 
 
 ### _Bloco 2_: Tabela de dados
