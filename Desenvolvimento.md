@@ -1,8 +1,10 @@
 ## Modelagem
 
+### Dados dos planetas
+
 Ao estudar JavaScript adorei descobrir recursos como closure e poder passar função como argumento, 
 mas senti falta de outros, como suporte nativo a Enum, como tem minha linguagem mãe Java. Em Java
-os enums são um tipo de singleto, podendo ter 
+os enums são um tipo de singleto, podendo ter até métodos
  
 ```js
 /**
