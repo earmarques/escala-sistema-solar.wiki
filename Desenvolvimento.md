@@ -2,21 +2,17 @@
 
 ### Dados dos planetas
 
-Ao estudar JavaScript adorei descobrir recursos como closure e poder passar função como argumento, 
-mas senti falta de outros, como suporte nativo a Enum, como tem minha linguagem mãe Java. Em Java
-os enums são um tipo de singleto, podendo ter até métodos
- 
+Ao estudar _JavaScript_ adorei descobrir recursos como `closure` e poder passar função como argumento, 
+mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguagem mãe Java. 
+<br>
+Em Java os enums são um tipo de singleto, podendo ter até métodos de instância. Só pode haver um objeto do tipo definido na classe na RAM. 
+<br>E são objetos imutáveis, em referência de memória e a seus atributos(properties) constantes em cascata nas dependências.
+
+Despois de ler muito, desci um nível mais proximo da máquina.. ligeiramente. A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe Object. 
+
+
 ```js
-/**
- *   Classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
- * constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
- * o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
- * passado com todos eles de uma vez.
- *
- *  Depois de pronto, teremos uma vetor imutável de objetos imutáveis.
- *  A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
- *
- */
+
 class Enum {
 
   /**
@@ -61,6 +57,28 @@ class Enum {
     });
     this.valoresEnum.push(valorEnum);
   }
+
+```
+
+
+
+
+
+JS permite esse ajuste para três características:
+
+ 
+```js
+/**
+ *   Classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
+ * constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
+ * o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
+ * passado com todos eles de uma vez.
+ *
+ *  Depois de pronto, teremos uma vetor imutável de objetos imutáveis.
+ *  A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
+ *
+ */
+
 
 }
 ```
