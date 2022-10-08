@@ -8,7 +8,9 @@ mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguag
 Em Java os enums são um tipo de singleto, podendo ter até métodos de instância. Só pode haver um objeto do tipo definido na classe na RAM. 
 <br>E são objetos imutáveis, em referência de memória e a seus atributos(properties) constantes em cascata nas dependências.
 
-Despois de ler muito, desci um nível mais proximo da máquina.. ligeiramente. A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe Object. 
+Despois de ler muito, desci um nível mais proximo da máquina.. ligeiramente. A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe `Object`. 
+
+`Object.defineProperty` é um método de classe que atua sobre o umbigo do objeto passado como parâmetro - no código abaixo, a referência `this`. 
 
 ```js
 
