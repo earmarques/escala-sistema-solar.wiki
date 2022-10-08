@@ -1,6 +1,4 @@
-## Modelagem
-
-### Dados dos planetas
+## Dados dos planetas
 
 Ao estudar _JavaScript_ adorei descobrir recursos como `closure` e poder passar função como argumento, 
 mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguagem mãe Java. 
