@@ -10,25 +10,10 @@ Em Java os enums são um tipo de singleto, podendo ter até métodos de instânc
 
 Despois de ler muito, desci um nível mais proximo da máquina.. ligeiramente. A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe Object. 
 
-
 ```js
 
 class Enum {
-
-  /**
-   * Recebe uma coleção de objetos, os transformam em objetos imutáveis e armazena em um
-   * vetor também imutável.
-   */
   static initEnum(objetos) {
-    /**
-     *   Primeiramente dexamos a nossa coleção de objetos fixa, ninguém entra, ninguém sai.
-     * Fazemos isso definindo a propriedade 'valoresEnum' como um vetor imutável.
-     *
-     *   Devemos passar todos os objetos ao vetor(coleção) de uma só vez, porque depois de criado,
-     * não será permitdo adicionar novos ou remover existentes (writable:false no []),
-     * muito menos tentar alterar o atributo 'writable' da propriedade '[] - vetor', porque
-     * estamos fazendo o atributo de propriedade 'configurable' igual a false.
-     */
     Object.defineProperty(this, 'valoresEnum', {
       value: [],
       configurable: false,
@@ -39,6 +24,30 @@ class Enum {
 
     Object.freeze(this.valoresEnum);
   }
+
+...ººº...
+```
+
+//----------------------------------------
+  /**
+   * Recebe uma coleção de objetos, os transformam em objetos imutáveis e armazena em um
+   * vetor também imutável.
+   */
+
+    /**
+     *   Primeiramente dexamos a nossa coleção de objetos fixa, ninguém entra, ninguém sai.
+     * Fazemos isso definindo a propriedade 'valoresEnum' como um vetor imutável.
+     *
+     *   Devemos passar todos os objetos ao vetor(coleção) de uma só vez, porque depois de criado,
+     * não será permitdo adicionar novos ou remover existentes (writable:false no []),
+     * muito menos tentar alterar o atributo 'writable' da propriedade '[] - vetor', porque
+     * estamos fazendo o atributo de propriedade 'configurable' igual a false.
+     */
+//-----------------------------------------
+
+
+```js
+
 
 
   static extrairValoresDosObjetos(objetos) {
