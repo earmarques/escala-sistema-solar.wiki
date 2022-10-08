@@ -8,5 +8,5 @@
     * [B4:Regra de 3](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#bloco-4-regra-de-3)
 
 * [Desnvolvimento](https://github.com/earmarques/escala-sistema-solar/wiki/Desnvolvimento)
-    * [Modelagem](https://github.com/earmarques/escala-sistema-solar/wiki/Desenvolvimento#modelagem)
-    * [Dados_Planetas](https://github.com/earmarques/escala-sistema-solar/wiki/Desenvolvimento#dados-dos-planetas)
+    * [Modelagem](https://github.com/earmarques/escala-sistema-solar/wiki/Modelagem)
+    * [Dados_Planetas](https://github.com/earmarques/escala-sistema-solar/wiki/Modelagem#dados-dos-planetas)
