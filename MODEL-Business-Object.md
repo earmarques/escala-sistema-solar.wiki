@@ -1,7 +1,8 @@
-# MODEL
+<hr>
+
+## MODEL Business Object
 
  Nós temos três objetos de domínio ou de negócio: `Astro`, `Calculo` e `BaseReferencia`.
-
 
 ### POJO
 
@@ -89,7 +90,7 @@ O _Observador_ pode estar interessado em mais de um assunto (_subject_), portant
 Na linha indicada #.2 insere o elemento ina pilha(stack). Mais tarde, na linha #.3 o objeto observado chamará o método `#update()` pra dizer que mudou de estado.
 
 
-### Concret Class Observable
+#### Concret Class Observable
 
 Agora vamos as classes concretas de _Observavel_. A lousa da regra de 3 é o painel que preciso atualizar. Seu conteúdo é dependente de 3 objetos e um atributo interno: planeta selecionado(`AstroObservado`), o calculo desejado - se diâmetro  ou distância(`CalculoObservado`), e qual fator de conversão eu vou utilizar na regra de 3 (`BaseReferenciaObservada`).  
  
@@ -124,7 +125,7 @@ Notar seu `#set()`, toda vez que é alterado ele invoca o método herdado da cla
 
 
 
-### Concret Class Observer
+#### Concret Class Observer
 
 ```js
 class LousaRegra3 extends Observador {
