@@ -79,7 +79,6 @@ class Observador {
       observavel.adicionar(this);                   //.1
       this.observaveis.push(observavel);            //.2 
     }
-
   }
   update() {}                                       //.3
 }
