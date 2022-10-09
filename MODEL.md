@@ -1,4 +1,4 @@
-## MVC in Observer Design Pattern
+# MODEL
 
  Nós temos três objetos de domínio ou de negócio: `Astro`, `Calculo` e `BaseReferencia`.
 
