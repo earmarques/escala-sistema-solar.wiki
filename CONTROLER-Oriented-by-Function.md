@@ -14,12 +14,10 @@ const calculoSelecionado = new CalculoObservado();
 const baseSelecionada = new BaseReferenciaObservada();
 const regra3 = new LousaRegra3();
 
-
 //Constantes Enum's
 const ASTROS = class extends Enum {};
 const CALCULO = class extends Enum {};
 const BASE = class extends Enum {};
-
 
 //DOM Object's
 let linhaSelecionada = null;    // planeta
@@ -36,7 +34,6 @@ let abaSelecionada = null;      // calculo
   adicionarEscutaLinhaTabela();
 
 ```
-
 Depois o que segue é gestão de estado de objetos baseada em eventos. 
 
 **Functions of Controller**
