@@ -1,6 +1,14 @@
 ## Dados dos planetas
 
-Ao estudar _JavaScript_ adorei descobrir recursos como `closure` e poder passar função como argumento, 
+Os dados dos planetas são constantes. Inicialmente queriamos modelar os planetas como objetos Enum's com 3 atributos contantes. 
+<br>Descobrimos como congelar variáveis e torná-las imutáveis. Acabei modelando usando classe mesmo, com três `Business Logic Concept Object's - BO's` -. `Astro` / `Calculo` / `BaseReferencia`. Preciso abrir um patch :- fazer um fork-repo para Enun's lib in JavaScript JS e lincar AQUI. 
+
+
+<hr style="width:62.5%">
+
+### Enum in JavaScript
+
+_JavaScript_ possui recursos incríveis como `closure` e podermos passar função como argumento, 
 mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguagem mãe Java. 
 <br>
 Em Java os enums são um tipo de singleto, podendo ter até métodos de instância. Só pode haver um objeto do tipo definido na classe na RAM. 
@@ -73,24 +81,18 @@ class Enum {
   }
 
 ```
+ Classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
+ constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
+ o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
+ passado com todos eles de uma vez.
+ Depois de pronto, teremos uma vetor imutável de objetos imutáveis.
+ A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
+
 
 
 
  
 ```js
-/**
- *   Classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
- * constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
- * o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
- * passado com todos eles de uma vez.
- *
- *  Depois de pronto, teremos uma vetor imutável de objetos imutáveis.
- *  A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
- *
- */
-
-
-}
 ```
 ```js
 ```
