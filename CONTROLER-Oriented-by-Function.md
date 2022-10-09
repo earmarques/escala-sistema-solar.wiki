@@ -42,7 +42,6 @@ Depois o que segue é gestão de estado de objetos baseada em eventos.
 
 * adicionarEscutaLinhaTabela
 * processarSelecaoPlaneta(event)
-* escreverNomePlanetaCabecalho
 * tratarLinhaSelecionada
 * processarSelecaoAbaCalculo(event) 
 * destacarLinha
