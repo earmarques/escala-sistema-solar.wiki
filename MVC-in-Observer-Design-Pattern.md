@@ -31,3 +31,11 @@ class BaseReferencia {
   }
 ...ººº...
 ```
+
+### Design Pattern Observer
+
+    _Observer_ é um padrão muito elegante. Faz um acoplamento fraco entre objetos. Exemplo: Fazer um cadastro em algum **canal**, site, e receber notificações. O objeto **pessoa** que fez o cadastro está acoplado ao objeto canal, e canal notifica pessoa sobre atualizações.
+
+    Observer precisa de duas interfaces, a primeira representa o objeto que estamos observando, sobre cujas alterações queremos ser notificados: _Subject/Observable_.
+
+
