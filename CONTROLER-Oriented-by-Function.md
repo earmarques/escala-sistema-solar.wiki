@@ -44,7 +44,7 @@ Depois o que segue é gestão de estado de objetos baseada em eventos.
 * processarSelecaoAbaCalculo(event) 
 * destacarLinha
 * destacarAba
-* ...ººº...
+* ...
 
 E uma classe auxiliar, class `Util`.
 
