@@ -143,14 +143,52 @@ em que fica montada o cálculo de proporções da regra de três.
   Esta classe guarda uma cópia das variáveis de aplicação que guardam os estados
 da máquina: {planeta, calculo, base-referencia}.
 Suas referências estão sempre atualizada por estar monitorando cada alteração
-na variáveis de negócio. Sua única porta de alteração no valor informa ao observador,
+na variáveis de negócio. 
+
+Sua única porta de alteração no valor informa ao observador,
 pela referência interna de acoplamento, invocando <code>Observador#update()</code>,
-que fara em si um 'set' usando um 'get' nos valores recém atualizados.
+que fara em si um 'set' usando um 'get' nos valores recém atualizados. 
 
-Possui um objeto `canetao` que escreve toda a regra de três na lousa nos eventos set's
-de atualizações dos objetos do domínio _Observavel_ que este observador monitora.
+```js
+/**
+   *  Observer Pattern - Observer#update()
+   *
+   * 1. Atualiza todas as referências privadas Business Object's.,
+   * 2. Apagar a lousa e variáveis de retorno de métodos chamados repetidas vezes.,
+   * 3. Refaz o mapeamento dos campos com os valores dos BO's atualizados.,
+   * 4. Escreve as contas novamente.
+   *
+   */
+  update() {
+    for (let i = 0; i < this.observaveis.length; i++) {   // 1.
+                                           
+      let obs = this.observaveis[i];       
+                                           
+      switch (obs.getClass()) {            
+        case 'AstroObservado':             
+          this.planeta = obs.get();        
+          break;                                    
+        case 'CalculoObservado':           
+          this.calculo = obs.get();        
+          break;                           
+        case 'BaseReferenciaObservada':    
+          this.base = obs.get();           
+          break;                           
+      }                                    
+    }                                      
+    this.apagarLousa();                   // 2.
+    this.carregarMapaCampos()            // 3.
+    this.canetaoEscreva();              // 4.
+  }
 
- A _LouzaRegra3_ está disposta por parágrafos modelados por um vetor #p, de tamanho variável,
- guardando todos os campos que sofrem alteração naquela mesma linha - parágrafo.
+...ººº...
+
+
+```
+É isso, qualquer objeto observado que mude de estado, o observado notifica o observador(update) LousaRegra3 que se repinta
+Possui um objeto `canetao` que escreve toda a regra de três na lousa nos eventos set's de atualizações dos objetos do domínio _Observavel_ que este observador monitora (ler código). Apaga tudo e reescreve a lousa.
+
+
+
  
 
