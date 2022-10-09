@@ -30,6 +30,7 @@ class BaseReferencia {
     this.id = id;
   }
 ...ººº...
+
 ```
 
 ### Design Pattern Observer
