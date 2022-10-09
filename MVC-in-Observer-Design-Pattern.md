@@ -85,7 +85,7 @@ Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores inte
 <br>
 `notificarTodosObservadores()` corre a coleção de observadores e invoca o método `update()` dentro de observador para informar que houve alterações e este corrija seu estado.
 
-O `Observador` pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesses estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
+O _Observador_ pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesses estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
 ```js
 adicionar(observavel) {
     if (observavel instanceof Observavel) {
