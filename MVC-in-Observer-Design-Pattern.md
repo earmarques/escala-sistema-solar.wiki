@@ -37,6 +37,48 @@ class BaseReferencia {
 
   _Observer_ é um padrão muito elegante. Faz um acoplamento fraco entre objetos. Exemplo: Fazer um cadastro em algum **canal**, site, e receber notificações. O objeto **pessoa** que fez o cadastro está acoplado ao objeto canal, e canal notifica pessoa sobre atualizações.
 
-  Observer precisa de duas interfaces, a primeira representa o objeto que estamos observando, sobre cujas alterações queremos ser notificados - _Subject/Observable_. A segunda interface é o observador - _Observer_, aquele que está interessado em saber sobre sobre _Subject/Observable_.
+  _Observer_ precisa de duas interfaces, a primeira representa o objeto que estamos observando, sobre cujas alterações queremos ser notificados - _Subject/Observable_. A segunda interface é o observador - _Observer_, aquele que está interessado em saber sobre _Subject/Observable_.
+
+```js
 
 
+// |=> Interfaces
+
+// Subject/Observable Interface
+
+class Observavel {
+  constructor() {
+    this.observadores = [];
+  }
+
+  adicionar(observador) {
+    if (observador instanceof Observador) {
+      this.observadores.push(observador);
+    }
+  }
+
+  notificarTodosObservadores() {
+    this.observadores.forEach(function (obs) {
+      obs.update();
+    });
+  }
+}
+
+// Observer Interface
+
+class Observador {
+  constructor() {
+    this.observaveis = [];
+  }
+  adicionar(observavel) {
+    if (observavel instanceof Observavel) {
+      observavel.adicionar(this);
+      this.observaveis.push(observavel);
+    }
+
+  }
+  update() {}
+}
+
+```
+Note que `Observavel` possui um vetor, uma coleção de observadores interessados, são os seguidores da celebridade. `Observavel` concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida o assinante, observador possui um referencia do objeto _Observable_ que está interessado. 
