@@ -56,6 +56,7 @@ class Enum {
 
 ```
 ```js
+...ººº...
 
   static extrairValoresDosObjetos(objetos) {
     for (let chave of Object.keys(objetos)) {
