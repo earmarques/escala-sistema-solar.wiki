@@ -2,7 +2,7 @@
 
 ### Enum in JavaScript
 
-_JavaScript_ possui recursos incríveis como `closure` e podermos passar função como argumento, 
+_JavaScript_ possui recursos incríveis como `closure` e a possibilidade de passar função como argumento, 
 mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguagem mãe Java. 
 <br>
 Em Java os enums são um tipo de singleto, podendo ter até métodos de instância. Só pode haver um objeto do tipo definido na classe na RAM. 
@@ -40,7 +40,7 @@ class Enum {
 
 ```
 
-#### JS permite esse ajuste para três características:
+#### JS congela objetos ajustando três características(config properties):
 
 ```js
 
@@ -75,7 +75,10 @@ class Enum {
   }
 
 ```
- Classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
+
+#### _Orientações de uso_
+
+ A classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
  constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
  o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
  passado com todos eles de uma vez.
