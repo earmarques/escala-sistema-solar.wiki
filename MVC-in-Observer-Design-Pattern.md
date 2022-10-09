@@ -88,6 +88,9 @@ Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores inte
 O _Observador_ pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesse estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
 Na linha indicada #.2 insere o elemento ina pilha(stack). Mais tarde, na linha #.3 o objeto observado chamará o método `#update()` pra dizer que mudou de estado.
 
+
+### Concret Class Observable
+
 Agora vamos as classes concretas de _Observavel_. A lousa da regra de 3 é o painel que preciso atualizar. Seu conteúdo é dependente de 3 objetos: planeta selecionado(`AstroObservado`), o calculo desejado - se diâmetro  ou distância(`CalculoObservado`), e qual fator de conversão eu vou utilizar na regra de 3 (`BaseReferenciaObservada`).  
  
 São todas classes filhas de _Observavel_ (`extends`). Muito parecidas, vamos expor apenas do _subject_ Astro.
@@ -117,4 +120,51 @@ class AstroObservado extends Observavel {
 ```
 
 Notar seu `#set()`, toda vez que é alterado ele invoca o método herdado da classe mãe (`super`) para fazer o broadcast 
- - `super.notificarTodosObservadores();`.
+`super.notificarTodosObservadores();`.
+
+
+### Concret Class Observer
+
+```js
+class LousaRegra3 extends Observador {
+  constructor() {
+    super();
+    this.planet = null;''
+    this.calc = null;
+    this.bas = null;
+    this.fator = 1;
+```
+
+
+
+
+
+/**
+ *  Lousa Regra3 - representa cada campo que deve ser atualizado na lousa
+ * em que fica montada o cálculo de proporções da regra de três.
+ *<p>
+ * Esta classe guarda uma cópia das variáveis de aplicação que guardam os estados
+ * da máquina: {planeta, calculo, base-referencia}.
+ * <p>
+ * Suas referências estão sempre atualizada por estar monitorando cada alteração
+ * na variáveis de negócio. Sua única porta de alteração no valor informa ao observador,
+ * pela referência interna de acoplamento, invocando <code>Observador#update()</code>,
+ * que fara em si um 'set' usando um 'get' nos valores recém atualizados.
+ * <p>
+ *  Possui um <code>canetao</code> que escreve toda a regra de três na lousa nos eventos set's
+ *  de atualizações dos objetos do domínio <code>observavel</code> que este observador monitora.
+ * <p>
+ * A Louza Regra3 está disposta por parágrafos modelados por um vetor #p, de tamanho variável,
+ * guardando todos os campos que sofrem alteração naquela mesma linha - parágrafo.
+ * <br>
+ * <code>
+ *   parágrafo = [linha_i][campo_j] -> um vetor bi-dimensional com vetores internos
+ * de tamanho livre, variavél >> cada linha terá um número variável de campos que deverão ter
+ * seus valores atualizados, o vetor <u>linha</u> guarda os vetores <i>length-free</i> <u>campos</u>.
+ * </code> Isto é, o parágrafo é vetor que guarda chave composta p =  paragráfo[linha[campo[]]] = ;
+ * <br>
+ * OBS|=> A ordem dos índices é a mesma ordem dos campos na linha da lousa - da esquerda
+ * para direita.
+ *
+ *
+ */
