@@ -1,3 +1,4 @@
+
 O controle foi feito com funções. Funções para registrar eventos, exibir e ocultar painel, algums atributos de estado; funções e variáveis globais.
 
  ```js
