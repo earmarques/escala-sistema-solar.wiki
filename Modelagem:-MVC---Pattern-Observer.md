@@ -1,3 +1,5 @@
+
+
 ## Dados dos planetas
 
 Os dados dos planetas são constantes. Inicialmente queriamos modelar os planetas como objetos Enum's com 3 atributos contantes. 
@@ -90,7 +92,7 @@ class Enum {
 
 
 
-
+### Design Pattern Observer
  
 ```js
 ```
