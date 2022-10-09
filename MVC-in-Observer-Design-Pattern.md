@@ -81,11 +81,19 @@ class Observador {
 }
 
 ```
-Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores interessados, são os seguidores da celebridade. _Observavel_ concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida o assinante `Observador` possui uma referencia ao objeto _Observable_ que está interessado. 
+Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores interessados, são os seguidores da celebridade. _Observavel_ concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida, o assinante `Observador` possui uma referencia ao objeto _Observable_ que está interessado. 
 <br>
 `notificarTodosObservadores()` corre a coleção de observadores e invoca o método `update()` dentro de observador para informar que houve alterações e este corrija seu estado.
 
-O `Observador` 
-
-d
+O `Observador` pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesses estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
+```js
+adicionar(observavel) {
+    if (observavel instanceof Observavel) {
+      observavel.adicionar(this);                   //.1
+      this.observaveis.push(observavel);            //.2 
+    }
+  }
+  update() {}                                       //.3
+```
+Mais tarde
 
