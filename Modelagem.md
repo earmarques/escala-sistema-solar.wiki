@@ -26,29 +26,34 @@ class Enum {
   }
 
 ...ººº...
+
 ```
-
-//----------------------------------------
-  /**
-   * Recebe uma coleção de objetos, os transformam em objetos imutáveis e armazena em um
-   * vetor também imutável.
-   */
-
-    /**
-     *   Primeiramente dexamos a nossa coleção de objetos fixa, ninguém entra, ninguém sai.
-     * Fazemos isso definindo a propriedade 'valoresEnum' como um vetor imutável.
-     *
-     *   Devemos passar todos os objetos ao vetor(coleção) de uma só vez, porque depois de criado,
-     * não será permitdo adicionar novos ou remover existentes (writable:false no []),
-     * muito menos tentar alterar o atributo 'writable' da propriedade '[] - vetor', porque
-     * estamos fazendo o atributo de propriedade 'configurable' igual a false.
-     */
-//-----------------------------------------
-
 
 ```js
 
+  /**
+   *   Recebe uma coleção de objetos, os transformam em objetos imutáveis e armazena em um
+   * vetor também imutável.
+   */
 
+```
+
+#### JS permite esse ajuste para três características:
+
+```js
+
+  /**
+   *   Primeiramente dexamos a nossa coleção de objetos fixa, ninguém entra, ninguém sai.
+   * Fazemos isso definindo a propriedade 'valoresEnum' como um vetor imutável.
+   *
+   *   Devemos passar todos os objetos ao vetor(coleção) de uma só vez, porque depois de criado,
+   * não será permitdo adicionar novos ou remover existentes (writable:false no []),
+   * muito menos tentar alterar o atributo 'writable' da propriedade '[] - vetor', porque
+   * estamos fazendo o atributo de propriedade 'configurable' igual a false.
+   */
+
+```
+```js
 
   static extrairValoresDosObjetos(objetos) {
     for (let chave of Object.keys(objetos)) {
@@ -71,10 +76,6 @@ class Enum {
 
 
 
-
-
-JS permite esse ajuste para três características:
-
  
 ```js
 /**
@@ -91,7 +92,8 @@ JS permite esse ajuste para três características:
 
 }
 ```
- 
+```js
+```
 
 
 
