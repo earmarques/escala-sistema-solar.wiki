@@ -78,7 +78,7 @@ class Enum {
 
 #### _Orientações de uso_
 
- A classe base-mãe Enum que deverá ser extendida a fim de que os objetos da classe filha sejam
+ A classe base-mãe `Enum` que deverá ser extendida a fim de que os objetos da classe filha sejam
  constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
  o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
  passado com todos eles de uma vez.
