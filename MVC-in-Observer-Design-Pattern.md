@@ -72,28 +72,49 @@ class Observador {
   }
   adicionar(observavel) {
     if (observavel instanceof Observavel) {
-      observavel.adicionar(this);
-      this.observaveis.push(observavel);
-    }
-
-  }
-  update() {}
-}
-
-```
-Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores interessados, são os seguidores da celebridade. _Observavel_ concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida, o assinante `Observador` possui uma referencia ao objeto _Observable_ que está interessado. 
-<br>
-`notificarTodosObservadores()` corre a coleção de observadores e invoca o método `update()` dentro de observador para informar que houve alterações e este corrija seu estado.
-
-O _Observador_ pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesses estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
-```js
-adicionar(observavel) {
-    if (observavel instanceof Observavel) {
       observavel.adicionar(this);                   //.1
       this.observaveis.push(observavel);            //.2 
     }
+
   }
   update() {}                                       //.3
-```
-Mais tarde
+}
 
+```
+Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores interessados, são os seguidores da celebridade. _Observavel_ concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observador)`. Em contrapartida, o assinante `Observador` possui uma referencia ao objeto _Observable_ que está interessado. 
+<br>
+`#notificarTodosObservadores()` corre a coleção de observadores e invoca o método `#update()` dentro de _Observador_ para informar que houve alterações e este corrija seu estado.
+
+O _Observador_ pode estar interessado em mais de um assunto (_subject_), portanto, os objetos de interesse estão numa coleção - `observaveis = []`. Quando adicionar algum objeto de interresse, ele se cadastra pedindo ao _Observavel_ para lhe cadastrar(#.1).
+Na linha indicada #.2 insere o elemento ina pilha(stack). Mais tarde, na linha #.3 o objeto observado chamará o método `#update()` pra dizer que mudou de estado.
+
+Agora vamos as classes concretas de _Observavel_. A lousa da regra de 3 é o painel que preciso atualizar. Seu conteúdo é dependente de 3 objetos: planeta selecionado(`AstroObservado`), o calculo desejado - se diâmetro  ou distância(`CalculoObservado`), e qual fator de conversão eu vou utilizar na regra de 3 (`BaseReferenciaObservada`).  
+ 
+São todas classes filhas de _Observavel_ (`extends`). Muito parecidas, vamos expor apenas do _subject_ Astro.
+
+```js
+
+class CalculoObservado extends Observavel {          ...ººº...
+class BaseReferenciaObservada extends Observavel {   ...ººº...
+
+class AstroObservado extends Observavel {
+  constructor() {
+    super();
+    this.astro = null;
+  }
+  get() {
+    return this.astro;
+  }
+  set(astro) {
+    this.astro = astro;
+    super.notificarTodosObservadores();
+  }
+  getClass() {
+    return AstroObservado.name;
+  }
+}
+
+```
+
+Notar seu `#set()`, toda vez que é alterado ele invoca o método herdado da classe mãe (`super`) para fazer o broadcast 
+ - `super.notificarTodosObservadores();`.
