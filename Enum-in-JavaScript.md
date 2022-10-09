@@ -80,8 +80,9 @@ class Enum {
   }
 
 ```
+<hr style="width:62.5%">
 
-## APLICAÇÃO
+## Aplicando enum no código
 
 A classe Astro é o objeto que vamos congelar suas propriedades. É Astro que entrará no vetor-[] do enum.
 
