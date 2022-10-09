@@ -81,4 +81,11 @@ class Observador {
 }
 
 ```
-Note que `Observavel` possui um vetor, uma coleção de observadores interessados, são os seguidores da celebridade. `Observavel` concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida o assinante, observador possui um referencia do objeto _Observable_ que está interessado. 
+Note que `Observavel` possui um vetor (`[]`), uma coleção de observadores interessados, são os seguidores da celebridade. _Observavel_ concede permissão a observadores se cadastrarem em sua lista com o método `#adicionar(observavel)`. Em contrapartida o assinante `Observador` possui uma referencia ao objeto _Observable_ que está interessado. 
+<br>
+`notificarTodosObservadores()` corre a coleção de observadores e invoca o método `update()` dentro de observador para informar que houve alterações e este corrija seu estado.
+
+O `Observador` 
+
+d
+
