@@ -78,10 +78,10 @@ class Enum {
 
 #### _Orientações de uso_
 
- A classe base-mãe `Enum` que deverá ser extendida a fim de que os objetos da classe filha sejam
+ A classe mãe (abstract_inJS?) `Enum` deverá ser extendida a fim de que os objetos da classe filha sejam
  constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui
  o método de classe (static) #initEnum por onde um vetor de objetos deverá ser
- passado com todos eles de uma vez.
+ passado com todos de uma vez - não é permitido adicionar ou remover depois.
  Depois de pronto, teremos uma vetor imutável de objetos imutáveis.
  A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
 
