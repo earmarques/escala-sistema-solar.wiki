@@ -1,4 +1,5 @@
 [Home](https://github.com/earmarques/escala-sistema-solar/wiki)
+* [Contexto](https://github.com/earmarques/escala-sistema-solar/wiki#contexto)
 
 [Para Professores](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Professores)
 
