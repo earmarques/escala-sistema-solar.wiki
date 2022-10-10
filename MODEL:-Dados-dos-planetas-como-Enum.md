@@ -1,4 +1,4 @@
-# Modelagem do dados da tabela
+# Modelagem dos dados da tabela
 
   Os atributos nome, diametro e distância são constantes, então devemos encapsular em uma classe singleto de tipo enum, só há um planeta com propriedades constantes. Mas não há build-in's para enum em Javascript. Foi preciso configurar uma classe para que tivesse a imutabilidade(Enum in JavaScript) e como foi aplicado.
 
