@@ -62,6 +62,8 @@ BLOCK__ELEMENT: .seletor-calculo__moldura, .seletor-calculo__moldura-legenda
 
 * Javascript: [JQuery v3.4.1](https://jquery.com/)
 
+<br>
 
+[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/VIEW:-BEM-methodology#bem-methodology)
 
 
