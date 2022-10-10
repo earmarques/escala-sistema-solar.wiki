@@ -54,3 +54,14 @@ BLOCK__ELEMENT: .seletor-calculo__moldura, .seletor-calculo__moldura-legenda
 
 
 ```
+
+## Bibliotecas
+
+* CSS: [Bootstrap v4.3.1](https://getbootstrap.com/)
+  - Só foi usado as classes do layout para deixar **Responsivo**
+
+* JS: [JQuery v3.4.1](https://jquery.com/)
+
+
+
+
