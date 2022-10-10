@@ -21,6 +21,11 @@
      - [Concret Class Observer](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#concret-class-observer)
 
   * [CONTROLER: Oriented by Function](https://github.com/earmarques/escala-sistema-solar/wiki/CONTROLER:-Oriented-by-Function)
-
+ 
+  * [VIEW: BEM methodology](https://github.com/earmarques/escala-sistema-solar/wiki/VIEW:-BEM-methodology)
+    - [Recomendações BEM](https://github.com/earmarques/escala-sistema-solar/wiki/VIEW:-BEM-methodology#recomenda%C3%A7%C3%B5es-da-metodologia-bem)
+    - [Bibliotecas](https://github.com/earmarques/escala-sistema-solar/wiki/VIEW:-BEM-methodology#bibliotecas)
+  
+  
 
 
