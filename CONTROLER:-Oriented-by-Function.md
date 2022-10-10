@@ -49,5 +49,5 @@ Depois o que segue é gestão de estado de objetos baseada em eventos. Algumas f
 
 E uma classe auxiliar, class `Util`.
 
-
+[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/CONTROLER:-Oriented-by-Function#controler-oriented-by-function)
 
