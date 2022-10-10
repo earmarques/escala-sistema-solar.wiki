@@ -12,7 +12,7 @@ O controle foi feito com funções. Funções para registrar eventos, exibir e o
 const astroSelecionado = new AstroObservado();
 const calculoSelecionado = new CalculoObservado();
 const baseSelecionada = new BaseReferenciaObservada();
-const regra3 = new LousaRegra3();
+const regra3 = new LousaRegra3();    // Observer
 
 //Constantes Enum's
 const ASTROS = class extends Enum {};
