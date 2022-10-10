@@ -2,7 +2,7 @@
 
 ## BEM methodology
 
-A VIEW está no arquivo html e os css.
+A VIEW está escrita no arquivo index.html e os css, base.css e componentes.css.
 
 A estruturação de componentes e a estilização foi concebida na metodologia do [BEM](https://en.bem.info/methodology/):
 
