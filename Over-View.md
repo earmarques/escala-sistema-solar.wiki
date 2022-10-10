@@ -49,7 +49,7 @@ O único elemento ativo e que reflete alterações somente sobre o próprio bloc
 
 <br>
 
-[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#apresenta%C3%A7%C3%A3o)
+[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/Over-View)
 
 
 
