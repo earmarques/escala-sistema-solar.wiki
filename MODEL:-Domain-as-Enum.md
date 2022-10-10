@@ -145,3 +145,6 @@ CALCULO.DISTANCIA
 CALCULO.DIAMETRO
 
 ```
+
+<br>
+[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Domain-as-Enum#modelagem-dos-dados-da-tabela)
