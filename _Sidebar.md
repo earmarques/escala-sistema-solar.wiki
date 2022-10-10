@@ -1,5 +1,7 @@
 * [Home](https://github.com/earmarques/escala-sistema-solar/wiki)
+
 * [Para Professores](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Professores)
+
 * [Para Desenvolvedores]()
   * [Apresentação](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#apresenta%C3%A7%C3%A3o)
     * [B1:Imagem do sistema solar](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#bloco-1-imagem-do-sistema-solar)
@@ -7,6 +9,6 @@
     * [B3:Cálculo desejado](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#bloco-3-c%C3%A1lculo-desejado)
     * [B4:Regra de 3](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Desenvolvedores#bloco-4-regra-de-3)
 
-* [Desnvolvimento]()
+  * [Desnvolvimento]()
     * [Modelagem](https://github.com/earmarques/escala-sistema-solar/wiki/Modelagem)
     * [Dados_Planetas](https://github.com/earmarques/escala-sistema-solar/wiki/Modelagem#dados-dos-planetas)
