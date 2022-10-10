@@ -197,6 +197,6 @@ Possui um objeto `canetao` que escreve toda a regra de três na lousa nos evento
 
 <br>
 
-[:arrow_up: Ir para o topo](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#bos)
+[:arrow_up: Ir ao topo](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#bos)
  
 
