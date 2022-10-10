@@ -18,7 +18,9 @@
      - [POJO](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#pojo)   
      - [Design Pattern Observer](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#design-pattern-observer)
      - [Concret Class Observable](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#concret-class-observable)
+     - [Concret Class Observer](https://github.com/earmarques/escala-sistema-solar/wiki/MODEL:-Business-Object#concret-class-observer)
 
+  * [CONTROLER: Oriented by Function](https://github.com/earmarques/escala-sistema-solar/wiki/CONTROLER:-Oriented-by-Function)
 
 
 
