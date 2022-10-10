@@ -1,4 +1,4 @@
-* [Home](https://github.com/earmarques/escala-sistema-solar/wiki)
+[Home](https://github.com/earmarques/escala-sistema-solar/wiki)
 
 [Para Professores](https://github.com/earmarques/escala-sistema-solar/wiki/Para-Professores)
 
