@@ -12,13 +12,47 @@ A estruturação de componentes e a estilização foi concebida na metodologia d
 
 Há conjuntos de elementos associados que interagem entre si com a finalidade de realizar tarefas com um fim específico. Menus, abas, grupo de botões, são exemplos de elementos que trabalham em conjunto. A esse conjunto denominamos de BLOCK. Os elementos de um menu, p. ex., disparadores de ações, são elementos do BLOCK menu e os botões são os ELEMENT's.
 
-##### _Recomendações_
+##### _Recomendações da metodologia BEM_
 
-:izakaya_lantern: Cada block é independente e se ajusta responsivamente por serem todos os
-eus elementos internos com dimensões relativas ao seu container: block.
+:izakaya_lantern: Cada block é independente e se ajusta responsivamente por serem todos os seus elementos internos com dimensões relativas ao seu container: block.
 
 :izakaya_lantern: Todo bloco é ligado aos seus elementos por '__' - BLOCK__ELEMENT
 
 :izakaya_lantern: Todo modificador é um alterador do default, ligados por '--' - BLOCK__ELEMENT--MODIFIER.
 
 :izakaya_lantern: Separação de palavras semânticas para variáveis e objetos é por hífen '-' .
+
+##### Exemplo: 
+BOCK: .seletor-calculo 
+<br>
+BLOCK__ELEMENT: .seletor-calculo__moldura, .seletor-calculo__moldura-legenda
+
+```css
+/*--------------------------------*\
+        SELETOR DE CALCULO
+\*--------------------------------*/
+
+.seletor-calculo {
+	display: none;
+	font-size:1.0rem;
+	padding-top:1.7rem;
+}
+.seletor-calculo__moldura {
+	font-size:1.4em;
+
+	/* Resgatando default do navegador que o bootstrap zerar
+	fonte|=> https://www.w3schools.com/tags/tag_fieldset.asp */
+
+	display: block;
+	border: 2px groove white;
+	margin:0;
+	padding: 0 0.5rem 0.5rem;
+}
+.seletor-calculo__moldura-legenda {
+	font-size:inherit;
+	/* bootstrap põe pra 100% - a linha da moldura não fica perto da legenda */
+	width: auto;
+}
+
+
+```
