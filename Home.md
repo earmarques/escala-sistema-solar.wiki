@@ -4,7 +4,9 @@ Esta é uma ferramenta de auxílio a professores e alunos para compreensão das 
 
 <p color="black" align="center">  <img src=https://github.com/earmarques/escala-sistema-solar/blob/main/images/devs/family-album.png width=60%></p>
 
-As dimensões envolvidas na Astronomia são tão grandes e tão fora do cotidiano humano que é difícil e por vezes até impossível de imaginar algo tão grande como o chamado universo observável. As ilustrações que vemos quase por regra estão totalmente fora de escala. Júpiter é tão maior que mercúrio que por vezes os livros didáticos modificam o tamanho de um em relação ao outro para termos ambos na mesma figura. 
+As dimensões envolvidas na Astronomia são tão grandes e tão fora do cotidiano humano que é difícil e por vezes até impossível de imaginar algo tão grande como o chamado universo observável. 
+
+As ilustrações que vemos quase por regra estão totalmente fora de escala. Júpiter é tão maior que mercúrio que por vezes os livros didáticos modificam o tamanho de um em relação ao outro para termos ambos na mesma figura. 
 <br>Se há um ganho por um lado de podermos ver detalhes da superfície dos dois na mesma ilustração, temos em contrapartida a perda na real dimensão entre eles - sabemos que Jupiter é maior que Mercúrio, mas não ao certo o quanto é maior realmente.
 
 Com essa ferramenta podemos trazer o Sol, os planetas e as distâncias orbitais às dimensões humanas e assim termos uma noção mais correta das escalas do sistema solar. A ideia basica é: se o Sol tivesse um metro, quantos centímetros teria a Terra? Ou Quantas vezes Netuno está mais longe do Sol do que a Terra?
