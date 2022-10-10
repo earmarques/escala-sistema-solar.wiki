@@ -191,8 +191,11 @@ que fara em si um 'set' usando um 'get' nos valores recém atualizados.
 
 
 ```
-É isso, qualquer objeto observado que mude de estado, o observado notifica o observador(update) LousaRegra3 que se repinta
-Possui um objeto `canetao` que escreve toda a regra de três na lousa nos eventos set's de atualizações dos objetos do domínio _Observavel_ que este observador monitora (ler código). Apaga tudo e reescreve a lousa.
+É isso, qualquer objeto observado que mude de estado, o observado notifica o observador(update) LousaRegra3 que se repinta.
+
+Possui um objeto `canetao` que escreve toda a regra de três na lousa nos eventos set's de atualizações dos objetos do domínio _Observavel_ que este observador monitora (ler código). 
+<br>
+Apaga tudo e reescreve a lousa.
 
 
 <br>
