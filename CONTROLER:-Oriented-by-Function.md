@@ -34,7 +34,7 @@ let abaSelecionada = null;      // calculo
   adicionarEscutaLinhaTabela();
 
 ```
-Depois o que segue é gestão de estado de objetos baseada em eventos. 
+Depois o que segue é gestão de estado de objetos baseada em eventos. Algumas funções do controller são listadas a seguir.
 
 **Functions of Controller**
 
