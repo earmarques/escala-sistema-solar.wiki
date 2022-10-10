@@ -1,5 +1,5 @@
 
-# MODEL Business Object
+# BO's
 
  Nós temos três objetos de domínio ou de negócio: `Astro`, `Calculo` e `BaseReferencia`.
 
