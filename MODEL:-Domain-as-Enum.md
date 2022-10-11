@@ -31,11 +31,11 @@ class Enum {
     Object.freeze(this.valoresEnum);
   }
 
-...ººº...
+ººº
 
 ```
 
-Por fim congelamos a própria coleção COM `Object.freeze()`, não permitindo que novos objetos ou propriedades sejam adicionados a coleção, e previne algum objetos seja removido ou alterado.  
+Por fim congelamos a própria coleção com `Object.freeze()`, não permitindo que novos objetos ou propriedades sejam adicionados a coleção, e previne que algum objetos seja removido ou alterado.  
 
 A classe mãe (abstract_inJS?) `Enum` deverá ser extendida a fim de que os objetos da classe filha sejam constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui o método de classe (static) `#initEnum()` por onde um vetor de objetos deverá ser passado com todos de uma vez - não é permitido adicionar ou remover objetos depois(imutable).
 Depois de pronto, teremos uma vetor imutável de objetos imutáveis. A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
@@ -49,7 +49,7 @@ Depois de pronto, teremos uma vetor imutável de objetos imutáveis. A ideia é 
 
 ```
 
-#### JS congela objetos ajustando três características(config properties):
+#### JS trava propriedades de objetos ajustando três características(_config properties_):
 
 ```js
 
@@ -65,7 +65,8 @@ Depois de pronto, teremos uma vetor imutável de objetos imutáveis. A ideia é 
 
 ```
 ```js
-...ººº...
+
+ººº
 
   static extrairValoresDosObjetos(objetos) {
     for (let chave of Object.keys(objetos)) {
@@ -89,7 +90,7 @@ Depois de pronto, teremos uma vetor imutável de objetos imutáveis. A ideia é 
 
 ## Aplicando enum no código
 
-A classe Astro é o objeto que vamos congelar suas propriedades. É Astro que entrará no vetor-[] do enum.
+`Astro`, `Calculo` e `BaseReferencia` são os objetos que vamos trancar no método <kbd>#adicionarValorEnum</kbd>. São eles que entrarão no vetor ('[]') do enum.
 
 ```js
 class Astro {
@@ -98,10 +99,23 @@ class Astro {
     this.diametro = diametro;
     this.distancia = distancia;
   }
+ººº
+
+class Calculo {
+  constructor(tipo) {
+    this.tipo = tipo;
+  }
+ººº
+
+class BaseReferencia {
+  constructor(descricao, id) {
+    this.descricao = descricao;
+    this.id = id;
+  }
 
 ```
 
-  Declara e inicializa a coleção interna de Astro, de Calculo e Base de referência.
+  Declara e inicializa a coleção interna de Astro, de Calculo e BaseReferencia. `ASTROS`, `CALCULO` `BASE` são os enum com um conjunto fixos (<kbd>Object.freeze</kbd>) de objetos imutáveis (<kbd>Object.defineProperty</kbd>). 
 
 ```js
 // Inicialização do Controller  -------------------------------------------------------------------------------
