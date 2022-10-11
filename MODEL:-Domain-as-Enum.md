@@ -12,9 +12,9 @@ mas senti falta de outros, como um suporte nativo a Enum, como tem minha linguag
   Em Java os enums são um tipo de singleto, podendo ter até métodos de instância. Só pode haver um objeto do tipo definido na classe na RAM. 
 <br>E são objetos imutáveis, em referência de memória e a seus atributos(properties) constantes em cascata nas dependências.
 
-  Despois de ler muito, desci um nível mais proximo da máquina.. ligeiramente. A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe `Object`. 
+  A classe `Object` é a classe base do Java e do JavaScript para definição de classe, no caso, chegamos num nível onde ajustamos o default da instanciação da classe `Object`. `Object.defineProperty` é um método de classe que atua sobre o umbigo do objeto passado como parâmetro - no código abaixo, a referência `this`. `initEnum` bloqueia os elementos da coleção de objetos e ao `#extrairValoresDosObjetos()`, cada propriedade de cada objeto é também bloqueada no método `#adicionarValorEnum()`. 
 
-  `Object.defineProperty` é um método de classe que atua sobre o umbigo do objeto passado como parâmetro - no código abaixo, a referência `this`. 
+  
 
 ```js
 
@@ -34,6 +34,9 @@ class Enum {
 ...ººº...
 
 ```
+
+Por fim congelamos a própria coleção COM `Object.freeze()`, não permitindo que novos objetos ou propriedades sejam adicionados a coleção, e previne algum objetos seja removido ou alterado.  
+
 A classe mãe (abstract_inJS?) `Enum` deverá ser extendida a fim de que os objetos da classe filha sejam constantes imutáveis. Está classe, pretendida a ser uma classe abstrata, possui o método de classe (static) `#initEnum()` por onde um vetor de objetos deverá ser passado com todos de uma vez - não é permitido adicionar ou remover objetos depois(imutable).
 Depois de pronto, teremos uma vetor imutável de objetos imutáveis. A ideia é torná-los como se fossem atributos membros de classe e não de objetos.
 
